@@ -1,0 +1,269 @@
+/* General Styling */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(-45deg, #0f2027, #203a43, #2c5364, #1a1a2e);
+  background-size: 400% 400%;
+  animation: gradientBG 12s ease infinite;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+/* Animated Gradient Background */
+@keyframes gradientBG {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* Landing Container */
+.landing {
+  text-align: center;
+  width: 100%;
+  max-width: 1100px;
+  padding: 40px;
+}
+
+/* Hero Section */
+.hero h1 {
+  font-size: 2.8rem;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  color: #ddd;
+  margin-bottom: 50px;
+}
+
+/* Portal Cards Layout */
+.portals {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  margin-bottom: 50px;
+}
+
+/* Individual Card Styling */
+.card {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease, background 0.3s ease;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeIn 1s forwards;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  background: rgba(255, 255, 255, 0.1);
+}
+
+/* Fade-in Animation */
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Icons in Cards */
+.card .icon {
+  margin-bottom: 15px;
+  color: #ffd700;
+}
+
+/* Card Titles */
+.card h2 {
+  margin: 10px 0;
+  font-size: 1.5rem;
+  color: #fff;
+}
+
+/* Card Text */
+.card p {
+  font-size: 0.95rem;
+  color: #ccc;
+  margin-bottom: 20px;
+}
+
+/* Card Buttons */
+.card button {
+  background: #2a9d8f;
+  color: #fff;
+  font-size: 1rem;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.card button:hover {
+  background: #21776d;
+}
+
+/* Footer */
+footer {
+  margin-top: 20px;
+  font-size: 0.9rem;
+  color: #bbb;
+}
+/* Generic Portal Pages */
+.page {
+  text-align: center;
+  padding: 50px;
+}
+
+.page h1 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.page p {
+  font-size: 1.1rem;
+  color: #ddd;
+  margin-bottom: 30px;
+}
+
+.page a {
+  color: #ffd700;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.page a:hover {
+  text-decoration: underline;
+}
+/* Verifier Portal */
+.verifier input {
+  padding: 10px;
+  margin: 10px;
+  border-radius: 8px;
+  border: none;
+  width: 250px;
+  text-align: center;
+}
+
+.verifier button {
+  padding: 10px 20px;
+  border: none;
+  background: #ffd700;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.verifier button:hover {
+  background: #ffb400;
+}
+
+.verify-result {
+  margin-top: 20px;
+  padding: 15px;
+  border-radius: 10px;
+  font-size: 1.2rem;
+}
+
+.valid {
+  background: #1e3c72;
+  color: #00ff88;
+  padding: 15px;
+  border: 2px solid #00ff88;
+}
+
+.invalid {
+  background: #3c1e1e;
+  color: #ff4d4d;
+  padding: 15px;
+  border: 2px solid #ff4d4d;
+}
+/* Student Portal */
+.Student input {
+  display: block;
+  margin: 10px auto;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  width: 250px;
+  text-align: center;
+}
+
+.Student button {
+  padding: 10px 20px;
+  border: none;
+  background: #00bfff;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.Student button:hover {
+  background: #008ecc;
+}
+
+.Student .msg {
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+.Student ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+.Student li {
+  background: #222;
+  padding: 10px;
+  margin: 5px auto;
+  border-radius: 6px;
+  width: 60%;
+}
+/* Admin Dashboard */
+.admin .stats {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin: 30px 0;
+  flex-wrap: wrap;
+}
+
+.admin .stat-card {
+  background: rgba(255,255,255,0.05);
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+  width: 200px;
+  text-align: center;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.admin .stat-card:hover {
+  transform: translateY(-10px);
+  background: rgba(255,255,255,0.1);
+}
+
+.admin .stat-card h2 {
+  margin-bottom: 15px;
+  color: #ffd700;
+}
+
+.admin .stat-card p {
+  font-size: 1.5rem;
+  color: #fff;
+}
+
